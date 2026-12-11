@@ -2,7 +2,13 @@
 
 ## About me
 
-I am a Junior Data Analyst based in Kyiv, Ukraine.
+I'm an aspiring Data Analyst based in Kyiv, Ukraine, currently completing the Data Analytics program at Mate Academy.
+
+I enjoy working with data, identifying patterns, building interactive dashboards, and turning analytical findings into actionable business insights.
+
+I'm currently developing my skills in Python, statistics, and data analysis through hands-on projects.
+
+Open to Junior Data Analyst and Trainee Data Analyst opportunities.
 
 ## Technical Skills
 
