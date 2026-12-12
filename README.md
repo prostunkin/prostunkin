@@ -25,6 +25,19 @@ Open to Junior Data Analyst and Trainee Data Analyst opportunities.
 
 ### Email Metrics Analysis
 
+**Tools:** Tableau
+
+**Domain:** Marketing Analytics
+
+Interactive dashboard for analyzing email marketing performance, user engagement, and campaign effectiveness.
+
+**Key metrics:**
+- Open Rate
+- Click Rate
+- Click-to-Open Rate (CTOR)
+
+[View Dashboard](https://public.tableau.com/app/profile/dima.prostunkin/viz/Emailmetrics_17951717186290/Dashboard1)
+
 ## Education
 
 **Mate Academy**
@@ -39,19 +52,3 @@ Open to Junior Data Analyst and Trainee Data Analyst opportunities.
 ## Connect with me
 
 - [Tableau Public](https://public.tableau.com/app/profile/dima.prostunkin)
-
-
-**Tools:** Tableau
-
-**Domain:** Marketing Analytics
-
-Interactive dashboard for analyzing email marketing performance, user engagement, and campaign effectiveness.
-
-**Key metrics:**
-- Open Rate
-- Click Rate
-- Click-to-Open Rate (CTOR)
-
-[View Dashboard](https://public.tableau.com/app/profile/dima.prostunkin/viz/Emailmetrics_17951717186290/Dashboard1)
-
-
