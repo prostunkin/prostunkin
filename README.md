@@ -12,9 +12,12 @@ Open to Junior Data Analyst and Trainee Data Analyst opportunities.
 
 ## Technical Skills
 
-- SQL
-- Python
-- Tableau
-- Excel
-- A/B Testing
-- Statistics
+| Technology | Skills |
+| --- | --- |
+| **SQL** | JOINs, CTEs, Subqueries, Window Functions, Aggregations |
+| **Python** | Python Fundamentals, Pandas, Data Analysis |
+| **Tableau** | Interactive Dashboards, LOD Expressions, Calculated Fields, Data Visualization |
+| **Excel & Google Sheets** | Pivot Tables, Formulas, Data Cleaning, Reporting |
+| **Statistics** | Descriptive Statistics, Data Distribution, Bootstrap, Confidence Intervals |
+| **A/B Testing** | Hypothesis Testing, Sample Size, MDE, Statistical Power |
+
