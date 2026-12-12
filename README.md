@@ -21,3 +21,21 @@ Open to Junior Data Analyst and Trainee Data Analyst opportunities.
 | **Statistics** | Descriptive Statistics, Data Distribution, Bootstrap, Confidence Intervals |
 | **A/B Testing** | Hypothesis Testing, Sample Size, MDE, Statistical Power |
 
+## Featured Projects
+
+### Email Metrics Analysis
+
+**Tools:** Tableau
+
+**Domain:** Marketing Analytics
+
+Interactive dashboard for analyzing email marketing performance, user engagement, and campaign effectiveness.
+
+**Key metrics:**
+- Open Rate
+- Click Rate
+- Click-to-Open Rate (CTOR)
+
+[View Dashboard](https://public.tableau.com/app/profile/dima.prostunkin/viz/Emailmetrics_17951717186290/Dashboard1)
+
+
