@@ -38,6 +38,8 @@ Interactive dashboard for analyzing email marketing performance, user engagement
 
 [View Dashboard](https://public.tableau.com/app/profile/dima.prostunkin/viz/Emailmetrics_17951717186290/Dashboard1)
 
+[View Project on GitHub](https://github.com/prostunkin/email-metrics-analysis)
+
 ## Education
 
 **Mate Academy**
