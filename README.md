@@ -25,6 +25,22 @@ Open to Junior Data Analyst and Trainee Data Analyst opportunities.
 
 ### Email Metrics Analysis
 
+## Education
+
+**Mate Academy**
+- Data Analytics Program
+- Status: In progress
+
+**State University of Information and Communication Technology**
+- Bachelor's Degree
+- Entrepreneurship, Trade and Exchange Activities
+- Graduated: 2025
+
+## Connect with me
+
+- [Tableau Public](https://public.tableau.com/app/profile/dima.prostunkin)
+
+
 **Tools:** Tableau
 
 **Domain:** Marketing Analytics
